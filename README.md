@@ -173,7 +173,7 @@ flowchart TB
 
 **Colour key:** blue = data, purple = learned model, red = uncertainty, orange = policy, green = quality and human feedback, grey = evaluation, dashed = not yet implemented. Dotted arrows are observation or planned links, not part of the training path.
 
-### 2.2 Your five conceptual layers, mapped to code
+### 2.2 Five conceptual layers, mapped to code
 
 | # | Conceptual layer | Question it answers | Implementation | File |
 |---|---|---|---|---|
