@@ -1,0 +1,28 @@
+﻿# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# datasets: NOT redistributed (non-commercial licences, large)
+data/esconv/*
+data/empathetic_dialogues/*
+data/goemotions/*
+!data/esconv/.gitkeep
+!data/empathetic_dialogues/.gitkeep
+!data/goemotions/.gitkeep
+
+# experiment outputs and model files (keep the small synthetic example)
+results*/
+!results_synthetic/
+*.pt
+*.pth
+*.ckpt
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
