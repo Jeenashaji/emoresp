@@ -625,4 +625,4 @@ Behavioural assumptions live in `schema.py` on purpose, so they are visible and 
 - Guo, C., Pleiss, G., Sun, Y., Weinberger, K. Q. (2017). *On Calibration of Modern Neural Networks.* ICML. (temperature scaling)
 - Gal, Y., Ghahramani, Z. (2016). *Dropout as a Bayesian Approximation.* ICML. (MC-dropout)
 
-Check each dataset's licence before use or redistribution. The code's own licence is to be decided before any public release.
+
